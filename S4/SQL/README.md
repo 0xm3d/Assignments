@@ -7,7 +7,7 @@ Ten progressive SQL exercises completed during **Sprint 5** of the **YouCode Mar
 | **Author** | Mohamed Bouhadi |
 | **Program** | YouCode Maroc, class (403) A1 2026/2027 |
 | **Database** | MySQL 8 |
-| **Brief** | [Bases de SQL : le cinéma](assignment-10/bases-de-sql-le-cinema.pdf) (PDF, in French) |
+| **Brief** | [Bases de SQL : le cinéma](bases-de-sql-le-cinema.pdf) (PDF, in French) |
 
 ## Assignments
 
